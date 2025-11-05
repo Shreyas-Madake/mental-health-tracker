@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html >
+<head>
+  
+  <title>InnerEcho  | Mental Health Journal</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> InnerEcho</h1>
+    <p class="subtitle">Your personal mental health companion</p>
+
+    <label >How are you feeling today?</label>
+    <select id="mood">
+      <option>Happy</option>
+      <option>Sad</option>
+      <option>Anxious</option>
+      <option>Motivated</option>
+      <option>Angry</option>
+      <option>Calm</option>
+    </select>
+
+    
+    <p id="suggestion"></p>
+
+    <textarea id="entry" placeholder="Write your thoughts here..."></textarea>
+    <button id="saveBtn">Save Entry</button>
+
+    <h2>✨ Your Past Entries</h2>
+    <ul id="entriesList"></ul>
+
+    <h3>💬 Quote of the Day:</h3>
+    <p id="quote"></p>
+
+    <button id="downloadBtn">📥 Download My Journal</button>
+  </div>
+
+
+  <div id="popup" class="popup">
+  <div class="popup-content">
+    <h3>💙 It’s okay to feel sad sometimes</h3>
+    <p>You’re doing your best. Take a break, breathe, or listen to your favorite song 🎵</p>
+    <button id="closePopup">Got it 💪</button>
+  </div>
+</div>
+
+  <audio id="sadMusic" src="music/Sakura-Girl-Wake-Up-chosic.com_.mp3" ></audio>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
